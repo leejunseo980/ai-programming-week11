@@ -1,0 +1,13 @@
+### 실험 1
+.F..                                                                     [100%]
+E       AssertionError: assert ['1반', '1반 ', '2반'] == ['1반', '2반']
+E         
+E         At index 1 diff: '1반 ' != '2반'
+E         Left contains one more item: '2반'
+E         Use -v to get more diff
+1 failed, 3 passed in 0.98s
+### 실험 2
+F...                                                                     [100%]
+E       assert 103 == 100
+E        +  where 103 = len(           학번   이름   반     과목    점수\n0    20260083  함예나  2반     수학  69.0\n1    20260025  전지우  1반  프로그래밍  79.0\n2    20260...8  정소윤  2반     영어  89.0\n111  20260040  기서진  1반     영어  72.0\n112  20260047  서문하  1반     수학  54.0\n\n[103 rows x 5 columns])
+1 failed, 3 passed in 1.26s
